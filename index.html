@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukherjee Art | Your Complete Advertisement & Printing Solution</title>
+    <meta name="description" content="Mukherjee Art is a professional advertising and printing solution provider in Kolkata. We specialize in Sign Boards, Flex Banners, Glow Signs, and more.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#1e40af',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased selection:bg-primary selection:text-white">
+
+    <!-- Loading Overlay -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 glass transition-all duration-300" id="header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-blue-700 dark:from-blue-400 dark:to-blue-200">
+                        Mukherjee Art
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary transition">Home</a>
+                    <a href="#about" class="text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary transition">About</a>
+                    <a href="#services" class="text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary transition">Services</a>
+                    <a href="#portfolio" class="text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary transition">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary transition">Contact</a>
+                    
+                    <!-- Dark Mode Toggle -->
+                    <button id="darkModeToggle" class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5">
+                        <i class="fas fa-moon dark:hidden text-lg"></i>
+                        <i class="fas fa-sun hidden dark:block text-lg"></i>
+                    </button>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center gap-4">
+                    <button id="mobileDarkModeToggle" class="text-gray-500 dark:text-gray-400 p-2">
+                        <i class="fas fa-moon dark:hidden text-lg"></i>
+                        <i class="fas fa-sun hidden dark:block text-lg"></i>
+                    </button>
+                    <button id="mobileMenuBtn" class="text-gray-700 dark:text-gray-200 hover:text-primary focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white dark:bg-slate-900 border-t border-gray-100 dark:border-slate-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:text-primary hover:bg-gray-50 dark:hover:bg-slate-800">Home</a>
+                <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:text-primary hover:bg-gray-50 dark:hover:bg-slate-800">About</a>
+                <a href="#services" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:text-primary hover:bg-gray-50 dark:hover:bg-slate-800">Services</a>
+                <a href="#portfolio" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:text-primary hover:bg-gray-50 dark:hover:bg-slate-800">Portfolio</a>
+                <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:text-primary hover:bg-gray-50 dark:hover:bg-slate-800">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-gradient text-white flex items-center min-h-screen">
+        <div class="absolute inset-0 bg-black/40 dark:bg-black/60 z-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 animate-slide-up" style="animation-delay: 0.1s;">
+                Mukherjee Art<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-cyan-300">Advertisement Solution</span>
+            </h1>
+            <p class="mt-4 max-w-2xl text-lg md:text-2xl mx-auto font-light text-gray-200 mb-10 animate-slide-up" style="animation-delay: 0.3s;">
+                Professional Sign Boards, Flex Printing, ACP Branding & Wall Painting Services in Kolkata.
+            </p>
+            <div class="flex justify-center gap-4 animate-slide-up" style="animation-delay: 0.5s;">
+                <a href="tel:7980882066" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105">
+                    <i class="fas fa-phone-alt mr-2"></i> Call Now
+                </a>
+                <a href="#contact" class="bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/30 text-white font-semibold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105">
+                    Get Quote
+                </a>
+            </div>
+        </div>
+        
+        <!-- Animated Shape -->
+        <div class="absolute bottom-[-10%] left-[-10%] w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float z-0"></div>
+        <div class="absolute top-[-10%] right-[-10%] w-96 h-96 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float z-0" style="animation-delay: 2s;"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50 dark:bg-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto reveal">
+                <h2 class="text-base text-primary font-semibold tracking-wide uppercase">Discover Who We Are</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl">
+                    About Mukherjee Art
+                </p>
+                <div class="mt-4 w-24 h-1 bg-primary mx-auto rounded-full"></div>
+                <p class="mt-6 text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Mukherjee Art is a professional advertising and printing solution provider based in Kolkata. We specialize in Sign Boards, Flex Banners, Glow Signs, Vinyl Printing, ACP Branding and Wall Painting with high-quality materials and affordable pricing. With years of experience, we bring your brand's vision to life with striking visuals and durable products.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-base text-primary font-semibold tracking-wide uppercase">What We Do</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl">
+                    Our Services
+                </p>
+                <div class="mt-4 w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="glass rounded-2xl p-8 card-hover reveal">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-sign"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sign Board</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Custom indoor and outdoor sign boards crafted to make your business stand out.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass rounded-2xl p-8 card-hover reveal" style="transition-delay: 0.1s;">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Flex Banner</h3>
+                    <p class="text-gray-600 dark:text-gray-400">High-quality flex printing solutions for events, promotions, and hoardings.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass rounded-2xl p-8 card-hover reveal" style="transition-delay: 0.2s;">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Glow Sign</h3>
+                    <p class="text-gray-600 dark:text-gray-400">LED and illuminated sign boards that capture attention day and night.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glass rounded-2xl p-8 card-hover reveal" style="transition-delay: 0.3s;">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-sticky-note"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Vinyl Print</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Premium vinyl sticker printing for glass, vehicles, and wall decor.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="glass rounded-2xl p-8 card-hover reveal" style="transition-delay: 0.4s;">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">ACP Branding</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Modern Aluminum Composite Panel (ACP) signage and 3D letter branding.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="glass rounded-2xl p-8 card-hover reveal" style="transition-delay: 0.5s;">
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Wall Painting</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Professional commercial wall painting for large-scale advertising.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50 dark:bg-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-base text-primary font-semibold tracking-wide uppercase">Our Work</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl">
+                    Portfolio Gallery
+                </p>
+                <div class="mt-4 w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Portfolio Item -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-lg reveal">
+                    <div class="aspect-w-4 aspect-h-3 bg-gray-300 dark:bg-slate-700 w-full h-64 flex items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-image text-4xl"></i>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-white text-xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Shop Sign Boards</h4>
+                        <p class="text-blue-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Retail Branding</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden shadow-lg reveal" style="transition-delay: 0.1s;">
+                    <div class="aspect-w-4 aspect-h-3 bg-gray-300 dark:bg-slate-700 w-full h-64 flex items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-image text-4xl"></i>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-white text-xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">ACP Branding</h4>
+                        <p class="text-blue-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Corporate Signage</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden shadow-lg reveal" style="transition-delay: 0.2s;">
+                    <div class="aspect-w-4 aspect-h-3 bg-gray-300 dark:bg-slate-700 w-full h-64 flex items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-image text-4xl"></i>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-white text-xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Flex Banner Printing</h4>
+                        <p class="text-blue-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Event Banners</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden shadow-lg reveal" style="transition-delay: 0.3s;">
+                    <div class="aspect-w-4 aspect-h-3 bg-gray-300 dark:bg-slate-700 w-full h-64 flex items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-image text-4xl"></i>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-white text-xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Wall Painting Projects</h4>
+                        <p class="text-blue-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Commercial Art</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden shadow-lg reveal" style="transition-delay: 0.4s;">
+                    <div class="aspect-w-4 aspect-h-3 bg-gray-300 dark:bg-slate-700 w-full h-64 flex items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-image text-4xl"></i>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-white text-xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Glow Sign Projects</h4>
+                        <p class="text-blue-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Night Advertising</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden shadow-lg reveal" style="transition-delay: 0.5s;">
+                    <div class="aspect-w-4 aspect-h-3 bg-gray-300 dark:bg-slate-700 w-full h-64 flex items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-image text-4xl"></i>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-white text-xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Vinyl Branding</h4>
+                        <p class="text-blue-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Indoor Decor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-base text-primary font-semibold tracking-wide uppercase">Our Strengths</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl">
+                    Why Choose Us
+                </p>
+                <div class="mt-4 w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- Features -->
+                <div class="glass p-6 rounded-xl text-center reveal card-hover">
+                    <i class="fas fa-users text-3xl text-primary mb-4"></i>
+                    <h4 class="font-bold text-lg">Professional Team</h4>
+                </div>
+                <div class="glass p-6 rounded-xl text-center reveal card-hover" style="transition-delay: 0.1s;">
+                    <i class="fas fa-tags text-3xl text-primary mb-4"></i>
+                    <h4 class="font-bold text-lg">Affordable Pricing</h4>
+                </div>
+                <div class="glass p-6 rounded-xl text-center reveal card-hover" style="transition-delay: 0.2s;">
+                    <i class="fas fa-gem text-3xl text-primary mb-4"></i>
+                    <h4 class="font-bold text-lg">Quality Materials</h4>
+                </div>
+                <div class="glass p-6 rounded-xl text-center reveal card-hover" style="transition-delay: 0.3s;">
+                    <i class="fas fa-truck-fast text-3xl text-primary mb-4"></i>
+                    <h4 class="font-bold text-lg">Fast Delivery</h4>
+                </div>
+                <div class="glass p-6 rounded-xl text-center reveal card-hover" style="transition-delay: 0.4s;">
+                    <i class="fas fa-pen-nib text-3xl text-primary mb-4"></i>
+                    <h4 class="font-bold text-lg">Custom Designs</h4>
+                </div>
+                <div class="glass p-6 rounded-xl text-center reveal card-hover" style="transition-delay: 0.5s;">
+                    <i class="fas fa-face-smile text-3xl text-primary mb-4"></i>
+                    <h4 class="font-bold text-lg">Customer Satisfaction</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50 dark:bg-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-base text-primary font-semibold tracking-wide uppercase">Testimonials</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl">
+                    What Our Clients Say
+                </p>
+                <div class="mt-4 w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="glass p-8 rounded-2xl relative reveal">
+                    <i class="fas fa-quote-left text-4xl text-gray-200 dark:text-gray-700 absolute top-4 left-4 z-0"></i>
+                    <div class="relative z-10">
+                        <p class="text-gray-600 dark:text-gray-300 italic mb-6">"Mukherjee Art transformed our shopfront with an amazing ACP branding board. Very professional and delivered on time!"</p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-xl mr-4">R</div>
+                            <div>
+                                <h5 class="font-bold">Rahul Retailers</h5>
+                                <div class="text-yellow-400 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="glass p-8 rounded-2xl relative reveal" style="transition-delay: 0.2s;">
+                    <i class="fas fa-quote-left text-4xl text-gray-200 dark:text-gray-700 absolute top-4 left-4 z-0"></i>
+                    <div class="relative z-10">
+                        <p class="text-gray-600 dark:text-gray-300 italic mb-6">"Excellent flex printing quality. The colors were vibrant and the material is highly durable. Highly recommended in Kolkata."</p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-xl mr-4">S</div>
+                            <div>
+                                <h5 class="font-bold">S. Enterprise</h5>
+                                <div class="text-yellow-400 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="glass p-8 rounded-2xl relative reveal" style="transition-delay: 0.4s;">
+                    <i class="fas fa-quote-left text-4xl text-gray-200 dark:text-gray-700 absolute top-4 left-4 z-0"></i>
+                    <div class="relative z-10">
+                        <p class="text-gray-600 dark:text-gray-300 italic mb-6">"The glow sign board they made for our restaurant is perfect. The team was very cooperative and understood our design needs."</p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-xl mr-4">T</div>
+                            <div>
+                                <h5 class="font-bold">Taste Cafe</h5>
+                                <div class="text-yellow-400 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-base text-primary font-semibold tracking-wide uppercase">Get In Touch</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl">
+                    Contact Mukherjee Art
+                </p>
+                <div class="mt-4 w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="reveal">
+                    <h3 class="text-2xl font-bold mb-6">Let's discuss your project!</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8">Ready to upgrade your brand's visibility? Contact us today for a free quote or to discuss your advertising needs.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 dark:bg-blue-900/30 text-primary rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Phone</h4>
+                                <p class="text-gray-600 dark:text-gray-400 mt-1">
+                                    <a href="tel:7980882066" class="hover:text-primary transition">7980882066</a><br>
+                                    <a href="tel:8100005602" class="hover:text-primary transition">8100005602</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 dark:bg-blue-900/30 text-primary rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Email</h4>
+                                <p class="text-gray-600 dark:text-gray-400 mt-1">
+                                    <a href="mailto:mukherjeeart@gmail.com" class="hover:text-primary transition">mukherjeeart@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 dark:bg-blue-900/30 text-primary rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Address</h4>
+                                <p class="text-gray-600 dark:text-gray-400 mt-1">
+                                    408, Netaji Colony,<br>Kolkata – 700090
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 flex flex-wrap gap-4">
+                        <a href="tel:7980882066" class="bg-primary hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md transition transform hover:-translate-y-1">
+                            <i class="fas fa-phone-alt mr-2"></i> Call Now
+                        </a>
+                        <a href="mailto:mukherjeeart@gmail.com" class="bg-gray-800 hover:bg-gray-900 dark:bg-gray-700 dark:hover:bg-gray-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md transition transform hover:-translate-y-1">
+                            <i class="fas fa-envelope mr-2"></i> Send Email
+                        </a>
+                        <a href="https://wa.me/917980882066" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md transition transform hover:-translate-y-1">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Google Map Placeholder -->
+                <div class="glass p-2 rounded-2xl h-[400px] reveal" style="transition-delay: 0.2s;">
+                    <div class="w-full h-full bg-gray-200 dark:bg-slate-700 rounded-xl flex flex-col items-center justify-center text-gray-500 dark:text-gray-400">
+                        <i class="fas fa-map-marked-alt text-5xl mb-4"></i>
+                        <p class="font-medium">Google Maps Embed Placeholder</p>
+                        <p class="text-sm mt-2">408, Netaji Colony, Kolkata – 700090</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 dark:bg-black text-white pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-200 mb-2">Mukherjee Art</h2>
+                    <p class="text-gray-400 text-sm">Advertisement Solution</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary hover:text-white transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-pink-600 hover:text-white transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/917980882066" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-green-500 hover:text-white transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2026 Mukherjee Art. All Rights Reserved.</p>
+                <p class="text-gray-500 text-sm mt-2 md:mt-0">
+                    <a href="dashboard.html" class="hover:text-primary transition"><i class="fas fa-lock mr-1"></i> Admin Login</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300 transform translate-y-4 hover:bg-blue-600 z-40 focus:outline-none">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
